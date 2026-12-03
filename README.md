@@ -4,21 +4,20 @@ A beginner-friendly machine learning project that predicts the species of an iri
 
 ## Project overview
 
-This project trains a Support Vector Machine (SVM) classifier using the classic Iris dataset. It includes a reproducible Python script and a Jupyter notebook from the original project.
+This project trains a Support Vector Machine (SVM) classifier using the classic Iris dataset. The repository includes a standalone Python script that can run without downloading a separate CSV file.
 
 ### Features
-- Loads the Iris dataset
+- Loads the Iris dataset from scikit-learn
 - Splits data into training and testing sets
+- Scales features with StandardScaler
 - Trains an SVM classification model
 - Reports accuracy and a classification report
 - Displays a confusion matrix
 
 ## Technologies
 - Python
-- pandas
 - scikit-learn
 - Matplotlib
-- Jupyter Notebook
 
 ## Getting started
 
@@ -33,27 +32,27 @@ This project trains a Support Vector Machine (SVM) classifier using the classic 
    pip install -r requirements.txt
    ```
 
-3. Run the standalone script:
+3. Run the classifier:
    ```bash
    python iris_classifier.py
    ```
 
 The script uses scikit-learn's built-in Iris dataset, so no separate CSV download is required.
 
-## Jupyter notebook
+## Original notebook dataset note
 
-The original `Iris Flower.ipynb` notebook expects a file named `IRIS.csv` in the notebook's working directory. The CSV is not included in this repository. The standalone `iris_classifier.py` script is the easiest way to run the project without that file.
+The original notebook in the supplied project archive reads a file named `IRIS.csv`. That CSV is not included in the archive or this repository. The standalone script avoids this issue by loading the equivalent built-in Iris dataset provided by scikit-learn.
 
-Expected CSV columns:
+If you choose to run the original notebook, place an `IRIS.csv` file in the notebook's working directory with these columns:
 - `sepal_length`
 - `sepal_width`
 - `petal_length`
 - `petal_width`
 - `species`
 
-## Model
+## Model evaluation
 
-The script uses an SVM classifier with a stratified 80/20 train-test split. Metrics are calculated when you run the script; no benchmark score is claimed here.
+The script uses an SVM classifier with a stratified 80/20 train-test split. It prints evaluation metrics when run; no benchmark score is claimed in advance.
 
 ## License
 
