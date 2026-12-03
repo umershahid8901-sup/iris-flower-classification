@@ -1,1 +1,7 @@
-__pycache__/\n*.py[cod]\n.ipynb_checkpoints/\n.venv/\nvenv/\nenv/\n.DS_Store\n
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
