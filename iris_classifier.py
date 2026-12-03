@@ -24,7 +24,7 @@ def main():
     predictions = model.predict(X_test)
 
     print(f"Accuracy: {accuracy_score(y_test, predictions):.4f}")
-    print("\\nClassification report:")
+    print("\nClassification report:")
     print(classification_report(y_test, predictions, target_names=iris.target_names))
 
     ConfusionMatrixDisplay.from_predictions(
